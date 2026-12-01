@@ -1,6 +1,5 @@
 # HN week 17: Startup
 
-> **TLDR:** Five high-scoring Hacker News stories for Apr 20 to Apr 26, with the comments that shaped the practical case for and against them.
 
 **Coverage:** 2026-04-20 through 2026-04-26  
 **Method:** Ranked by Hacker News points, with comment count as the tie-breaker. Hacker News does not publish comment scores, so comments are ranked by replies.

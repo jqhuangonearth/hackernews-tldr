@@ -1,6 +1,5 @@
 # HN week 28: Ai
 
-> **TLDR:** Five high-scoring Hacker News stories for Jul 6 to Jul 12, with the comments that shaped the practical case for and against them.
 
 **Coverage:** 2026-07-06 through 2026-07-12  
 **Method:** Ranked by Hacker News points, with comment count as the tie-breaker. Hacker News does not publish comment scores, so comments are ranked by replies.

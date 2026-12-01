@@ -1,6 +1,5 @@
 # HN week 43: Security
 
-> **TLDR:** Five high-scoring Hacker News stories for Oct 19 to Oct 25, with the comments that shaped the practical case for and against them.
 
 **Coverage:** 2026-10-19 through 2026-10-25  
 **Method:** Ranked by Hacker News points, with comment count as the tie-breaker. Hacker News does not publish comment scores, so comments are ranked by replies.

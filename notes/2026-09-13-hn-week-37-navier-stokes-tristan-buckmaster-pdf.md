@@ -1,6 +1,5 @@
 # HN week 37: Ai
 
-> **TLDR:** Five high-scoring Hacker News stories for Sep 7 to Sep 13, with the comments that shaped the practical case for and against them.
 
 **Coverage:** 2026-09-07 through 2026-09-13  
 **Method:** Ranked by Hacker News points, with comment count as the tie-breaker. Hacker News does not publish comment scores, so comments are ranked by replies.

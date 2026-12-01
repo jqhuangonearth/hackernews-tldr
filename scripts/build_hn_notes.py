@@ -189,6 +189,11 @@ def write_note(week, start, end, stories):
 
 
 def main():
+    raise SystemExit(
+        "This legacy generator is disabled: it does not read and summarize each story, "
+        "and could overwrite reviewed notes. Create reading notes through the scheduled "
+        "editorial workflow instead."
+    )
     parser = argparse.ArgumentParser()
     parser.add_argument("--week", required=True, help="ISO week, for example 2026-W01")
     args = parser.parse_args()

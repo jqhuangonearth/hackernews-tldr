@@ -1,6 +1,5 @@
 # HN week 32: Llm
 
-> **TLDR:** Five high-scoring Hacker News stories for Aug 3 to Aug 9, with the comments that shaped the practical case for and against them.
 
 **Coverage:** 2026-08-03 through 2026-08-09  
 **Method:** Ranked by Hacker News points, with comment count as the tie-breaker. Hacker News does not publish comment scores, so comments are ranked by replies.

@@ -1,6 +1,5 @@
 # HN week 39: Engineering judgment
 
-> **TLDR:** Five high-scoring Hacker News stories for Sep 21 to Sep 27, with the comments that shaped the practical case for and against them.
 
 **Coverage:** 2026-09-21 through 2026-09-27  
 **Method:** Ranked by Hacker News points, with comment count as the tie-breaker. Hacker News does not publish comment scores, so comments are ranked by replies.

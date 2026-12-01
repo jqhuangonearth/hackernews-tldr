@@ -1,6 +1,5 @@
 # HN week 35: Engineering judgment
 
-> **TLDR:** Five high-scoring Hacker News stories for Aug 24 to Aug 30, with the comments that shaped the practical case for and against them.
 
 **Coverage:** 2026-08-24 through 2026-08-30  
 **Method:** Ranked by Hacker News points, with comment count as the tie-breaker. Hacker News does not publish comment scores, so comments are ranked by replies.

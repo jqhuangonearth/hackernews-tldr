@@ -1,6 +1,5 @@
 # HN week 20: Ai
 
-> **TLDR:** Five high-scoring Hacker News stories for May 11 to May 17, with the comments that shaped the practical case for and against them.
 
 **Coverage:** 2026-05-11 through 2026-05-17  
 **Method:** Ranked by Hacker News points, with comment count as the tie-breaker. Hacker News does not publish comment scores, so comments are ranked by replies.

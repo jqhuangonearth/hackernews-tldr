@@ -1,6 +1,5 @@
 # HN week 04: Ai
 
-> **TLDR:** Five high-scoring Hacker News stories for Jan 19 to Jan 25, with the comments that shaped the practical case for and against them.
 
 **Coverage:** 2026-01-19 through 2026-01-25  
 **Method:** Ranked by Hacker News points, with comment count as the tie-breaker. Hacker News does not publish comment scores, so comments are ranked by replies.

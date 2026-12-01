@@ -1,6 +1,5 @@
 # HN week 42: Engineering judgment
 
-> **TLDR:** Five high-scoring Hacker News stories for Oct 12 to Oct 18, with the comments that shaped the practical case for and against them.
 
 **Coverage:** 2026-10-12 through 2026-10-18  
 **Method:** Ranked by Hacker News points, with comment count as the tie-breaker. Hacker News does not publish comment scores, so comments are ranked by replies.

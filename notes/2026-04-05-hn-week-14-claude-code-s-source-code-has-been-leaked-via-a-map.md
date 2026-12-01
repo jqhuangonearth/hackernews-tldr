@@ -1,6 +1,5 @@
 # HN week 14: Browser
 
-> **TLDR:** Five high-scoring Hacker News stories for Mar 30 to Apr 5, with the comments that shaped the practical case for and against them.
 
 **Coverage:** 2026-03-30 through 2026-04-05  
 **Method:** Ranked by Hacker News points, with comment count as the tie-breaker. Hacker News does not publish comment scores, so comments are ranked by replies.
