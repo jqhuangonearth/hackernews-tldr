@@ -1,6 +1,6 @@
 # Hacker News reading notes
 
-This private archive collects weekly Hacker News reading notes for 2026 and short notes from the Tuesday, Thursday, and Saturday reading routine.
+This archive collects Hacker News reading notes, including weekly selections from 2026 and regular notes published on Tuesdays, Thursdays, and Saturdays.
 
 Each note should include a TL;DR for each story, links to its Hacker News discussion and source, and a discussion of relevant comments. Hacker News does not publish individual comment scores, so the old collector ranked comments by the number of replies beneath them.
 
