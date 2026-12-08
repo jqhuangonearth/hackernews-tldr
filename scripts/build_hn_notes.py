@@ -14,7 +14,7 @@ from pathlib import Path
 
 API = "https://hn.algolia.com/api/v1"
 ROOT = Path(__file__).resolve().parents[1]
-NOTES = ROOT / "notes"
+NOTES = ROOT / "weekly-tldr"
 USER_AGENT = "hackernews-notes/1.0"
 
 
