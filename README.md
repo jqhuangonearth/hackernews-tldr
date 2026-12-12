@@ -1,6 +1,6 @@
 # Hacker News reading notes
 
-This archive is for people who want to keep up with Hacker News but don't have time to read every story and discussion one by one. It collects weekly selections from 2026 and regular notes published on Tuesdays, Thursdays, and Saturdays.
+This archive is for whom want to keep up with Hacker News but don't have time to read every story and discussion one by one. It collects weekly selections from 2026 and regular notes published on Tuesdays, Thursdays, and Saturdays.
 
 Each note should include a TL;DR for each story, links to its Hacker News discussion and source, and a discussion of relevant comments. Hacker News does not publish individual comment scores, so the old collector ranked comments by the number of replies beneath them.
 
