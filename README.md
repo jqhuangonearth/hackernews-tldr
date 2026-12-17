@@ -10,6 +10,14 @@ The historical backfill needs editorial review. Only the November 8 note has bee
 
 Contributions are welcome. Open an issue or pull request to suggest a story, improve a summary, correct an error, or help review the historical notes. Please link to the original story and relevant discussion, and distinguish verified facts from opinion.
 
+## Running with your own agent
+
+Clone or fork this repository, then open it with an agent that can browse the web and write Markdown files. Ask the agent to read [AGENT.md](AGENT.md) before starting. For example:
+
+> Read AGENT.md, then create a Hacker News reading note for the days not yet covered. Save it in `weekly-tldr/` and give me a link to the finished file.
+
+The guide covers story selection, source and comment review, per-story summaries, and the note format. You can run the prompt whenever you like or configure a recurring schedule using your agent's scheduling tools. Choose your own time zone and Git remote. Review the result before publishing it.
+
 ## File names
 
 Files use `YYYY-MM-DD-unique-name.md`. Weekly backfills use the last date in their coverage period. Routine notes use the date on which the reading window closes.
